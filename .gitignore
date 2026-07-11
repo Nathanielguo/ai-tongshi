@@ -1,0 +1,14 @@
+.DS_Store
+.netlify/
+node_modules/
+dist/
+
+# Local project coordination and agent memory
+AGENTS.md
+MEMORY.md
+
+# Logs and local environment files
+*.log
+.env
+.env.*
+!.env.example
